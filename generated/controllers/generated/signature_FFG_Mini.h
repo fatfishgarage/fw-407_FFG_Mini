@@ -2,5 +2,5 @@
 // CHeaderConsumer was generated automatically by rusEFI tool config_definition-all.jar based on gen_config.sh by SignatureConsumer
 //
 
-#define SIGNATURE_HASH 2893742474
-#define TS_SIGNATURE "rusEFI main.2026.12.04.FFG_Mini.2893742474"
+#define SIGNATURE_HASH 2409540258
+#define TS_SIGNATURE "rusEFI main.2026.12.05.FFG_Mini.2409540258"
