@@ -179,6 +179,7 @@
 #define BOARD_PC_VARIABLES_FROM_FILE
 #define BOARD_POPULAR_VEHICLES_FILE
 #define BOARD_PRIMING_PULSE_PANEL_FROM_FILE
+#define BOARD_SETTING_CONTEXT_HELP_FROM_FILE
 #define BOARD_TABLES_FROM_FILE
 #define BOARD_VE_FROM_FILE
 #define BOARD_VE_MENU_FROM_FILE
@@ -192,6 +193,7 @@
 #define boostType_e_OPEN_LOOP 0
 #define brain_input_pin_e_enum 0="NONE",34="Digital_IN_3 (PC0)",35="Digital_IN_3 (PC1)",37="Launch-In (PC3)",36="Table Switch (PC2)",25="VR / Hall 1 (PB7)",24="VR / Hall 2 (PB6)"
 #define brain_input_pin_e_fullenum "NONE","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","VR / Hall 2 (PB6)","VR / Hall 1 (PB7)","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","Digital_IN_3 (PC0)","Digital_IN_3 (PC1)","Table Switch (PC2)","Launch-In (PC3)","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID","INVALID"
+#define brain_pin_diag_e_PIN_DRIVER_NO_FEEDBACK 0x40
 #define brain_pin_diag_e_PIN_DRIVER_OFF 0x20
 #define brain_pin_diag_e_PIN_DRIVER_OVERTEMP 0x10
 #define brain_pin_diag_e_PIN_OK 0
@@ -1693,7 +1695,7 @@
 #define show_default_engine_type false
 #define show_tcu_gauges false
 #define show_vvt_output_pin true
-#define SIGNATURE_HASH 847785589
+#define SIGNATURE_HASH 3652720547
 #define SIMULATOR_TUNE_BIN_FILE_NAME "generated/simulator_tune_image.bin"
 #define SIMULATOR_TUNE_BIN_FILE_NAME_PREFIX "generated/simulator_tune_image"
 #define SIMULATOR_TUNE_BIN_FILE_NAME_SUFFIX ".bin"
@@ -2364,7 +2366,7 @@
 #define ts_show_wbo_canbus_set_index true
 #define ts_show_wbo_canbus_set_type false
 #define ts_show_wot_enrichment true
-#define TS_SIGNATURE "rusEFI main.2026.12.21.FFG_Mini.847785589"
+#define TS_SIGNATURE "rusEFI main.2026.12.22.FFG_Mini.3652720547"
 #define TS_SIMULATE_CAN '>'
 #define TS_SIMULATE_CAN_char >
 #define TS_TEST_COMMAND 't'
