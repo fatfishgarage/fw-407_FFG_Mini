@@ -867,7 +867,7 @@ struct output_channels_s {
 	 * units: RPM
 	 * offset 500
 	 */
-	uint16_t ISSValue = (uint16_t)0;
+	int16_t ISSValue = (int16_t)0;
 	/**
 	 * GPPWM Output
 	 * units: %
@@ -1709,11 +1709,11 @@ struct output_channels_s {
 	 */
 	scaled_channel<int16_t, 100, 1> irqLoad = (int16_t)0;
 	/**
-	 * need 4 byte alignment
-	 * units: units
+	 * Brake pressure voltage
+	 * units: V
 	 * offset 918
 	 */
-	uint8_t alignmentFill_at_918[2] = {};
+	scaled_channel<int16_t, 1000, 1> rawBrakePressure = (int16_t)0;
 	/**
 	 * AcPressure
 	offset 920 bit 0 */
