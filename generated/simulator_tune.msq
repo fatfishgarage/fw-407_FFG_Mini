@@ -1,13 +1,33 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <msq xmlns="http://www.msefi.com/:msq">
     <page/>
-    <page number="0" size="18820">
+    <page number="0" size="18892">
         <constant name="accelEnrichmentMode">"MS Adder"</constant>
         <constant name="accelerometerCsPin">"NONE"</constant>
         <constant name="accelerometerCsPinMode">"default"</constant>
         <constant name="accelerometerSpiDevice">"Off"</constant>
         <constant digits="1" name="acDelay" units="sec">0.5</constant>
         <constant digits="0" name="acIdleExtraOffset" units="%">15</constant>
+        <constant cols="1" digits="1" name="acIdlePressureAdder" rows="8" units="%">
+         15.0
+         15.0
+         15.0
+         15.0
+         15.0
+         15.0
+         15.0
+         15.0
+</constant>
+        <constant cols="1" digits="0" name="acIdlePressureBins" rows="8" units="{bitStringValue(pressureUnitsLabels, useMetricOnInterface)}">
+         0
+         400
+         800
+         1200
+         1600
+         2000
+         2400
+         2800
+</constant>
         <constant digits="0" name="acIdleRpmTarget" units="RPM">900</constant>
         <constant digits="0" name="acLowRpmLimit" units="RPM">500</constant>
         <constant name="acPressure_hwChannel">"NONE"</constant>
@@ -609,8 +629,8 @@
          900
          1050
 </constant>
-        <constant digits="0" name="byFirmwareVersion" units="index">20261231</constant>
-        <constant digits="0" name="calibrationBirthday" units="">20270101</constant>
+        <constant digits="0" name="byFirmwareVersion" units="index">20270101</constant>
+        <constant digits="0" name="calibrationBirthday" units="">20270102</constant>
         <constant digits="0" name="camDecoder2jzPosition" units="angle">95</constant>
         <constant digits="0" name="camDecoder2jzPrecision" units="">40</constant>
         <constant name="camInputs1">"NONE"</constant>
@@ -2726,6 +2746,34 @@
          3.08 1.64 1.15 1.19 0.99 0.76 0.64 0.6
 </constant>
         <constant digits="2" name="injectorSecondary_flow" units="">200.0</constant>
+        <constant cols="1" digits="1" name="injectorSmallPulseCurve" rows="12" units="%">
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+         0.0
+</constant>
+        <constant cols="1" digits="3" name="injectorSmallPulseCurveBins" rows="12" units="ms">
+         0.0
+         0.2
+         0.4
+         0.6
+         0.8
+         1.0
+         1.2
+         1.4
+         1.6
+         1.8
+         2.0
+         2.2
+</constant>
         <constant cols="1" digits="0" name="injectorStagingLoadBins" rows="6" units="{bitStringValue(afrLoadUnitLabels, afrLoadUnitIdx)}">
          0
          20
@@ -5267,7 +5315,7 @@
          1.15
          1.2
 </constant>
-        <constant cols="1" digits="0" name="tractionControlSpeedBins" rows="6" units="RPM">
+        <constant cols="1" digits="0" name="tractionControlSpeedBins" rows="6" units="{bitStringValue(velocityUnitsLabels, useMetricOnInterface)}">
          10
          30
          55
@@ -5398,6 +5446,7 @@
          0.0
 </constant>
         <constant name="useAbsolutePressureForLagTime">"no"</constant>
+        <constant name="useAcIdlePressureCurve">"Fixed"</constant>
         <constant name="useAdvanceCorrectionsForCranking">"no"</constant>
         <constant name="useAuxSpeedForSlipRatio">"no"</constant>
         <constant name="useBiQuadOnAuxSpeedSensors">"no"</constant>
@@ -6054,8 +6103,8 @@
 </constant>
         <constant name="yesUnderstandLocking">"no"</constant>
     </page>
-    <versionInfo firmwareInfo="20261228" nPages="1" signature="rusEFI main.2027.01.01.FFG_Mini.4154834189" version="5.0"/>
-    <bibliography author="rusEFI 20261228" writeDate="date"/>
+    <versionInfo firmwareInfo="20261230" nPages="1" signature="rusEFI main.2027.01.02.FFG_Mini.3585060144" version="5.0"/>
+    <bibliography author="rusEFI 20261230" writeDate="date"/>
     <settings/>
     <userComments/>
 </msq>
