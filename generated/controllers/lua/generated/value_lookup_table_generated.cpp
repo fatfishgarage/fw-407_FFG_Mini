@@ -325,6 +325,9 @@ const ConfigParameter allParameters[] = {
 	{ 0x1FE54374, // hpfpPid_iTermMin
 		[]() -> float { return engineConfiguration->hpfpPid_iTermMin; },
 		[](float value) { engineConfiguration->hpfpPid_iTermMin = static_cast<int16_t>(value); } },
+	{ 0x1FF5CE44, // enableTorqueEstimator
+		[]() -> float { return engineConfiguration->enableTorqueEstimator; },
+		[](float value) { engineConfiguration->enableTorqueEstimator = value != 0; } },
 	{ 0x210E4FB0, // wizardMapSensorType
 		[]() -> float { return config->wizardMapSensorType; },
 		[](float value) { config->wizardMapSensorType = value != 0; } },
@@ -1150,6 +1153,9 @@ const ConfigParameter allParameters[] = {
 	{ 0x80906CC9, // acLowRpmLimit
 		[]() -> float { return engineConfiguration->acLowRpmLimit; },
 		[](float value) { engineConfiguration->acLowRpmLimit = value; } },
+	{ 0x809084D2, // useAcIdlePressureCurve
+		[]() -> float { return engineConfiguration->useAcIdlePressureCurve; },
+		[](float value) { engineConfiguration->useAcIdlePressureCurve = value != 0; } },
 	{ 0x80A0FC44, // calibrationBirthday
 		[]() -> float { return engineConfiguration->calibrationBirthday; },
 		[](float value) { engineConfiguration->calibrationBirthday = static_cast<int>(value); } },
